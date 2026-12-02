@@ -1,19 +1,22 @@
-# Axel Gabriel
+<h1 align="center">Axel Gabriel</h1>
 
-## About Me:
-A Second Year Information Technology student at Batangas State University. I am currently focused on building prototypes, continuously upskilling, and deepening my knowledge in **Java** and core web app development principles.<br><br>This profile serves as a living documentation of my journey in programming and the projects I build along the way.
+<p align="center">
+  Second Year Information  student at Batangas State University. Aspiring ML engineer, learning in public.
+</p>
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/axel_gabrl) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/axel-gabriel-a7328442b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:axelclosagabriel12.28@gmail.com) 
+<!-- Tech icon row (skillicons.dev) -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,cpp,html,git,supabase,vercel" />
+</p>
 
-# GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=axelgabriel28&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=axelgabriel28&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=axelgabriel28&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<!-- Label badges (shields.io) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/learning-TypeScript%2C%20React%2C%20Supabase-green" />
+  <img src="https://img.shields.io/badge/open%20to-hackathons%20%26%20collabs-blueviolet" />
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=axelgabriel28&theme=dark&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://komarev.com/ghpvc/?username=axelgabriel28&icon=0&color=1)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Collapsible section -->
+<details>
+  <summary>GitHub Stats</summary>
+  <!-- stats images go here -->
+</details>
