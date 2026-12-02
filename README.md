@@ -6,7 +6,7 @@
 
 <!-- Tech icon row (skillicons.dev) -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,cpp,py,html,git,supabase,vercel" />
+  <!--<img src="https://skillicons.dev/icons?i=ts,react,cpp,py,html,git,supabase,vercel" />-->
 </p>
 
 <!-- Collapsible section -->
