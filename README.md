@@ -1,7 +1,7 @@
 <h1>Axel Gabriel</h1>
 
 <p>
-  Second Year Information  student at Batangas State University
+  2nd Year IT student at Batangas State University
 </p>
 
 <!-- Tech icon row (skillicons.dev) -->
